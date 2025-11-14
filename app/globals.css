@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Blog post content styling */
+.notion-content {
+  @apply text-gray-900 dark:text-gray-100;
+  line-height: 1.8;
+}
+
+.notion-content h1 {
+  @apply text-3xl font-bold mt-8 mb-4 text-gray-900 dark:text-white;
+}
+
+.notion-content h2 {
+  @apply text-2xl font-semibold mt-6 mb-3 text-gray-900 dark:text-white;
+}
+
+.notion-content h3 {
+  @apply text-xl font-semibold mt-4 mb-2 text-gray-900 dark:text-white;
+}
+
+.notion-content p {
+  @apply mb-4 text-gray-700 dark:text-gray-300;
+}
+
+.notion-content ul,
+.notion-content ol {
+  @apply mb-4 ml-6 space-y-2;
+}
+
+.notion-content li {
+  @apply text-gray-700 dark:text-gray-300;
+}
+
+.notion-content blockquote {
+  @apply border-l-4 border-gray-300 dark:border-gray-600 pl-4 italic my-4 text-gray-600 dark:text-gray-400;
+}
+
+.notion-content code {
+  @apply bg-gray-100 dark:bg-gray-800 px-2 py-1 rounded text-sm font-mono;
+}
+
+.notion-content pre {
+  @apply bg-gray-100 dark:bg-gray-800 p-4 rounded-lg overflow-x-auto my-4;
+}
+
+.notion-content pre code {
+  @apply bg-transparent p-0;
+}
+
+.notion-content a {
+  @apply text-blue-600 dark:text-blue-400 hover:underline;
+}
+
+.notion-content img {
+  @apply my-6 rounded-lg shadow-md;
+}
+
+.notion-content hr {
+  @apply my-8 border-gray-200 dark:border-gray-700;
+}
